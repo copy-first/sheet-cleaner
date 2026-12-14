@@ -1,0 +1,15 @@
+[rows]
+duplicates = "remove"       # or "report" (the default), or "ignore"
+key = "Order No"            # rows with the same number and different values are listed
+
+[columns.Date]
+type = "date"
+# order = "day-first"       # set it only if you know it
+
+[columns.Country]
+type = "choice"
+values = { "United States" = ["us", "usa"], "Germany" = ["Deutschland"] }
+
+[columns.Total]
+type = "number"
+units = ["$"]

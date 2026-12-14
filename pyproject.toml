@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sheet-cleaner"
+version = "1.0.0"
+description = "Cleans a CSV or XLSX table by written rules, lists every change and never guesses an unclear date."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "copy-first contributors" }]
+dependencies = ["openpyxl>=3.1,<4"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+sheet-cleaner = "sheet_cleaner:main"
+
+[tool.setuptools]
+py-modules = ["sheet_cleaner"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
